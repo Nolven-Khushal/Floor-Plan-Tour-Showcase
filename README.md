@@ -8,11 +8,11 @@
 
 ## Watch it
 
-[![Watch the tour](screenshots/opened.jpg)](video/Floor-Plan-Tour.mp4)
+[![Watch the tour](screenshots/opened.jpg)](https://github.com/Nolven-Khushal/Floor-Plan-Tour-Showcase/raw/HEAD/video/Floor-Plan-Tour.mp4)
 
-**[Full tour, 1 min 42 s](video/Floor-Plan-Tour.mp4)**: from a drawing to a room, a two bedroom home and a six level lake villa.
+**[Full tour, 1 min 42 s](https://github.com/Nolven-Khushal/Floor-Plan-Tour-Showcase/raw/HEAD/video/Floor-Plan-Tour.mp4)**: from a drawing to a room, a two bedroom home and a six level lake villa.
 
-It runs at **120 frames a second**. Download it if your browser plays it less smoothly.
+It runs at **120 frames a second**. The link downloads the file (87 MB).
 
 ## In motion
 
